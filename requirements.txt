@@ -1,0 +1,2 @@
+gurobipy==14.0.0
+numpy==2.4.4
